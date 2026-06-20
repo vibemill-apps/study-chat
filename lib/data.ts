@@ -4,3 +4,4 @@ export const starterMessages = [
   "Hey there! 👋 I'm StudyMate, your peer tutor. Paste a confusing passage or ask me anything about your course material—I'll help break it down.",
 ];
 // fix later
+// good enough
